@@ -1,0 +1,308 @@
+{
+  "config": {
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "ci": {
+        "commitHref": "https://gleichklang.eu/build/job/hrms/job/dev/job/hrms_qa_automation/job/HRMS-Playwright-Daily/151/"
+      },
+      "gitCommit": {
+        "shortHash": "3e551d5",
+        "hash": "3e551d5ebaafa661898aa4812a0bab527b3ce75b",
+        "subject": "PIN-221, PIN-38, PIN-494",
+        "body": "PIN-221, PIN-38, PIN-494\n",
+        "author": {
+          "name": "NJ-QA",
+          "email": "NJ.HINDOLI@gmail.com",
+          "time": 1796989384000
+        },
+        "committer": {
+          "name": "NJ-QA",
+          "email": "NJ.HINDOLI@gmail.com",
+          "time": 1796989384000
+        },
+        "branch": "feature/optimization-progressive-flows"
+      },
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/.daily-work/run-olf2d3/auth-setup/artifacts",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "ci": {
+            "commitHref": "https://gleichklang.eu/build/job/hrms/job/dev/job/hrms_qa_automation/job/HRMS-Playwright-Daily/151/"
+          },
+          "gitCommit": {
+            "shortHash": "3e551d5",
+            "hash": "3e551d5ebaafa661898aa4812a0bab527b3ce75b",
+            "subject": "PIN-221, PIN-38, PIN-494",
+            "body": "PIN-221, PIN-38, PIN-494\n",
+            "author": {
+              "name": "NJ-QA",
+              "email": "NJ.HINDOLI@gmail.com",
+              "time": 1796989384000
+            },
+            "committer": {
+              "name": "NJ-QA",
+              "email": "NJ.HINDOLI@gmail.com",
+              "time": 1796989384000
+            },
+            "branch": "feature/optimization-progressive-flows"
+          },
+          "actualWorkers": 1
+        },
+        "name": "auth-setup",
+        "testDir": "/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily",
+        "testIgnore": [],
+        "testMatch": [
+          "/auth-setup\\.spec\\.js/"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "reporter": [
+      [
+        "/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/scripts/dailyArtifactPaths.reporter.js",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report",
+          "open": "never"
+        }
+      ],
+      [
+        "/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/node_modules/allure-playwright/dist/cjs/index.js",
+        {
+          "detail": true,
+          "suiteTitle": true
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "playwright-report/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "test-results/results.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "configFile": "/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/playwright.daily-merge.config.js",
+    "rootDir": "/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily",
+    "quiet": false,
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.59.1",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "auth/auth-setup.spec.js",
+      "file": "auth/auth-setup.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Save authenticated user session",
+          "ok": false,
+          "tags": [
+            "daily-full"
+          ],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectName": "auth-setup",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 11847,
+                  "error": {
+                    "message": "Error: page.waitForResponse: Page crashed",
+                    "stack": "Error: page.waitForResponse: Page crashed\n    at LoginPage.submitEmail (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js:349:43)\n    at LoginPage.login (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js:207:38)\n    at LoginPage.loginAs (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js:164:16)\n    at Function.generateStorageStateForUser (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/auth/auth.setup.js:49:13)\n    at /var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/tests/auth/auth-setup.spec.js:19:7",
+                    "location": {
+                      "file": "/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js",
+                      "column": 43,
+                      "line": 349
+                    },
+                    "snippet": "   at ../pages/common/login.page.js:349\n\n\u001b[0m \u001b[90m 347 |\u001b[39m     \u001b[36masync\u001b[39m submitEmail(waitAction) {\n \u001b[90m 348 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 349 |\u001b[39m         \u001b[36mconst\u001b[39m responsePromise \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForResponse(response \u001b[33m=>\u001b[39m\n \u001b[90m     |\u001b[39m                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 350 |\u001b[39m             response\u001b[33m.\u001b[39murl()\u001b[33m.\u001b[39mincludes(\u001b[32m'/login'\u001b[39m) \u001b[33m&&\u001b[39m\n \u001b[90m 351 |\u001b[39m             response\u001b[33m.\u001b[39mrequest()\u001b[33m.\u001b[39mmethod() \u001b[33m===\u001b[39m \u001b[32m'POST'\u001b[39m\n \u001b[90m 352 |\u001b[39m         )\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js",
+                        "column": 43,
+                        "line": 349
+                      },
+                      "message": "Error: page.waitForResponse: Page crashed\n\n   at ../pages/common/login.page.js:349\n\n  347 |     async submitEmail(waitAction) {\n  348 |\n> 349 |         const responsePromise = this.page.waitForResponse(response =>\n      |                                           ^\n  350 |             response.url().includes('/login') &&\n  351 |             response.request().method() === 'POST'\n  352 |         );\n    at LoginPage.submitEmail (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js:349:43)\n    at LoginPage.login (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js:207:38)\n    at LoginPage.loginAs (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js:164:16)\n    at Function.generateStorageStateForUser (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/auth/auth.setup.js:49:13)\n    at /var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/tests/auth/auth-setup.spec.js:19:7"
+                    },
+                    {
+                      "location": {
+                        "file": "/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/utils/actions/UIActions.js",
+                        "column": 23,
+                        "line": 31
+                      },
+                      "message": "Error: locator.click: Target crashed \nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: /continue/i }).first()\u001b[22m\n\n\n   at ../utils/actions/UIActions.js:31\n\n  29 |\n  30 |         await locator.scrollIntoViewIfNeeded().catch(() => {});\n> 31 |         await locator.click(options);\n     |                       ^\n  32 |     }\n  33 |\n  34 |     // =====================================================\n    at UIActions.click (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/utils/actions/UIActions.js:31:23)\n    at LoginPage.clickContinue (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js:687:9)\n    at LoginPage.submitEmail (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js:354:9)\n    at LoginPage.login (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js:207:27)\n    at LoginPage.loginAs (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js:164:16)\n    at Function.generateStorageStateForUser (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/auth/auth.setup.js:49:13)\n    at /var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/tests/auth/auth-setup.spec.js:19:7"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "[2026-12-11 23:48:21] \u001b[32minfo\u001b[39m: Generating authentication storage state for user: qa.emp_b072852bd0614cf7@yopmail.com -> playwright/.auth/user.json\n"
+                    },
+                    {
+                      "text": "[2026-12-11 23:48:21] \u001b[32minfo\u001b[39m: Navigate to → /login\n"
+                    },
+                    {
+                      "text": "[2026-12-11 23:48:31] \u001b[32minfo\u001b[39m: Current URL → https://app.mbhrms.in/login\n"
+                    },
+                    {
+                      "text": "[2026-12-11 23:48:31] \u001b[32minfo\u001b[39m: Navigation completed in 10000 ms\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-11T23:48:19.982Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/test-results/auth-auth-setup-Save-authenticated-user-session-auth-setup/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/test-results/auth-auth-setup-Save-authenticated-user-session-auth-setup/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/test-results/auth-auth-setup-Save-authenticated-user-session-auth-setup/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js",
+                    "column": 43,
+                    "line": 349
+                  }
+                },
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 6048,
+                  "error": {
+                    "message": "Error: page.waitForResponse: Page crashed",
+                    "stack": "Error: page.waitForResponse: Page crashed\n    at LoginPage.submitEmail (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js:349:43)\n    at LoginPage.login (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js:207:38)\n    at LoginPage.loginAs (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js:164:16)\n    at Function.generateStorageStateForUser (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/auth/auth.setup.js:49:13)\n    at /var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/tests/auth/auth-setup.spec.js:19:7",
+                    "location": {
+                      "file": "/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js",
+                      "column": 43,
+                      "line": 349
+                    },
+                    "snippet": "   at ../pages/common/login.page.js:349\n\n\u001b[0m \u001b[90m 347 |\u001b[39m     \u001b[36masync\u001b[39m submitEmail(waitAction) {\n \u001b[90m 348 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 349 |\u001b[39m         \u001b[36mconst\u001b[39m responsePromise \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForResponse(response \u001b[33m=>\u001b[39m\n \u001b[90m     |\u001b[39m                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 350 |\u001b[39m             response\u001b[33m.\u001b[39murl()\u001b[33m.\u001b[39mincludes(\u001b[32m'/login'\u001b[39m) \u001b[33m&&\u001b[39m\n \u001b[90m 351 |\u001b[39m             response\u001b[33m.\u001b[39mrequest()\u001b[33m.\u001b[39mmethod() \u001b[33m===\u001b[39m \u001b[32m'POST'\u001b[39m\n \u001b[90m 352 |\u001b[39m         )\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js",
+                        "column": 43,
+                        "line": 349
+                      },
+                      "message": "Error: page.waitForResponse: Page crashed\n\n   at ../pages/common/login.page.js:349\n\n  347 |     async submitEmail(waitAction) {\n  348 |\n> 349 |         const responsePromise = this.page.waitForResponse(response =>\n      |                                           ^\n  350 |             response.url().includes('/login') &&\n  351 |             response.request().method() === 'POST'\n  352 |         );\n    at LoginPage.submitEmail (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js:349:43)\n    at LoginPage.login (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js:207:38)\n    at LoginPage.loginAs (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js:164:16)\n    at Function.generateStorageStateForUser (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/auth/auth.setup.js:49:13)\n    at /var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/tests/auth/auth-setup.spec.js:19:7"
+                    },
+                    {
+                      "location": {
+                        "file": "/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/utils/actions/UIActions.js",
+                        "column": 23,
+                        "line": 31
+                      },
+                      "message": "Error: locator.click: Target page, context or browser has been closed\n\n   at ../utils/actions/UIActions.js:31\n\n  29 |\n  30 |         await locator.scrollIntoViewIfNeeded().catch(() => {});\n> 31 |         await locator.click(options);\n     |                       ^\n  32 |     }\n  33 |\n  34 |     // =====================================================\n    at UIActions.click (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/utils/actions/UIActions.js:31:23)\n    at LoginPage.clickContinue (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js:687:9)\n    at LoginPage.submitEmail (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js:354:9)\n    at LoginPage.login (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js:207:27)\n    at LoginPage.loginAs (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js:164:16)\n    at Function.generateStorageStateForUser (/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/auth/auth.setup.js:49:13)\n    at /var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/tests/auth/auth-setup.spec.js:19:7"
+                    }
+                  ],
+                  "stdout": [
+                    {
+                      "text": "[2026-12-11 23:48:34] \u001b[32minfo\u001b[39m: Generating authentication storage state for user: qa.emp_b072852bd0614cf7@yopmail.com -> playwright/.auth/user.json\n"
+                    },
+                    {
+                      "text": "[2026-12-11 23:48:34] \u001b[32minfo\u001b[39m: Navigate to → /login\n"
+                    },
+                    {
+                      "text": "[2026-12-11 23:48:39] \u001b[32minfo\u001b[39m: Current URL → https://app.mbhrms.in/login\n"
+                    },
+                    {
+                      "text": "[2026-12-11 23:48:39] \u001b[32minfo\u001b[39m: Navigation completed in 4740 ms\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 1,
+                  "startTime": "2026-12-11T23:48:34.259Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "video",
+                      "contentType": "video/webm",
+                      "path": "/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/test-results/auth-auth-setup-Save-authenticated-user-session-auth-setup-retry1/video.webm"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/test-results/auth-auth-setup-Save-authenticated-user-session-auth-setup-retry1/error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/test-results/auth-auth-setup-Save-authenticated-user-session-auth-setup-retry1/trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/var/lib/jenkins/workspace/hrms/dev/hrms_qa_automation/HRMS-Playwright-Daily/pages/common/login.page.js",
+                    "column": 43,
+                    "line": 349
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "44e720bb4361772e1c64-e92d37f6630085db436c",
+          "file": "auth/auth-setup.spec.js",
+          "line": 12,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-11T23:48:18.048Z",
+    "duration": 22673.448974609375,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}
